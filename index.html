@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pr-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CEP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <header>
+          <div class="form-group">
+            <label for="cep" id="cep-label">Digite o CEP</label>
+            <input
+              type="text"
+              inputmode="numeric"
+              placeholder="XXXXX-XXX"
+              maxlength="8"
+              class="cep-inp"
+              id="cep"
+            />
+          </div>
+        </header>
+
+        <main>
+          <div class="dados">
+            <div class="input-group">
+              <label for="cidade">Cidade</label>
+              <input type="text" id="cidade" class="dado" disabled />
+            </div>
+
+            <div class="input-group">
+              <label for="estado">Estado</label>
+              <input type="text" id="estado" class="dado" disabled />
+            </div>
+
+            <div class="input-group">
+              <label for="lograd">Logradouro</label>
+              <input type="text" id="lograd" class="dado" disabled />
+            </div>
+
+            <div class="input-group">
+              <label for="bairro">Bairro</label>
+              <input type="text" class="dado" id="bairro" disabled />
+            </div>
+
+            <div class="input-group">
+              <label for="ddd">DDD</label>
+              <input type="text" class="dado" id="ddd" disabled />
+            </div>
+
+            <div class="input-group">
+              <label for="regiao">Região</label>
+              <input type="text" class="dado" id="regiao" disabled />
+            </div>
+          </div>
+        </main>
+
+        <footer>
+          <button id="submit" class="btn">LOCALIZAR</button>
+        </footer>
+      </form>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
